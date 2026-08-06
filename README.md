@@ -1,1 +1,1 @@
-# Ecommerce-sales-dashboard
+An end-to-end E-commerce Sales & Customer Analytics Dashboard analyzing 500k+ transactions using Python, Pandas, and Streamlit/Plotly. Tracks key business metrics including revenue growth, AOV, purchasing trends, and product performance.
